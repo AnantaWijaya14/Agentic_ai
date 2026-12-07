@@ -1,0 +1,28 @@
+# Daftar Model Gemini API
+
+- models/antigravity-preview-05-2026
+- models/antigravity-preview-09-2026
+- models/antigravity-preview-latest
+- models/deep-research-max-preview-04-2026
+- models/deep-research-preview-04-2026
+- models/deep-research-pro-preview-12-2025
+- models/gemini-2.5-flash
+- models/gemini-2.5-flash-image
+- models/gemini-2.5-flash-lite
+- models/gemini-2.5-pro
+- models/gemini-3-pro-image
+- models/gemini-3.1-flash-image
+- models/gemini-3.1-flash-lite
+- models/gemini-3.1-flash-lite-image
+- models/gemini-3.5-flash
+- models/gemini-3.5-flash-lite
+- models/gemini-3.6-flash
+- models/gemini-3.7-flash
+- models/gemini-3.8-flash
+- models/gemini-4-argon
+- models/gemini-embedding-001
+- models/gemini-embedding-2
+- models/gemini-nano-banana-2.1
+- models/gemini-omni-flash-preview
+- models/gemma-4-26b-a4b-it
+- models/gemma-4-31b-it
